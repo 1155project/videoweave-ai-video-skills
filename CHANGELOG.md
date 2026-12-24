@@ -3,6 +3,15 @@
 Versions follow `VERSION` in this folder. One number drives the Claude Code plugin, the marketplace
 entry, the Desktop extension manifest, and the release tag.
 
+## 1.11.0
+
+- **Added** `mask_faces` MCP tool: hide all faces in a clip, or the faces at a position (`left`, `top-center`,
+  `bottom-right`, or a row and column for a crowd), with a mosaic or a solid colour. Each mask follows its face and
+  extends past it by `margin_px` (default 20). The unmasked original stays in the file's version history.
+- **Changed** `restore_file_version` takes `confirm_unmask`: restoring a version that shows masked faces again is
+  refused until the user has agreed.
+- **Changed** the Desktop extension description now says 78 tools.
+
 ## 1.10.0
 
 - **Added** `add_inset_video` MCP tool: show a second clip as a small picture in a corner of the main clip, with a
